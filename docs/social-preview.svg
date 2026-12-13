@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="t d">
+  <title id="t">evalsmith: forge verified coding-eval tasks from real bug fixes</title>
+  <desc id="d">Deep teal banner with a coral anvil mark, the evalsmith wordmark, and a FAIL to PASS test flip.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04252B"/>
+      <stop offset="1" stop-color="#0B4A52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#7FD1C0" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7FD1C0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7FD1C0" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g transform="translate(0 120)">
+  <!-- anvil mark -->
+  <g transform="translate(96 96)">
+    <rect width="208" height="208" rx="44" fill="#062F36" stroke="#FF6B57" stroke-width="4"/>
+    <path d="M36 92h124c10 0 18-8 18-18v-6H70c-16 0-34 6-34 24z" fill="#FF6B57"/>
+    <path d="M66 98h84l-10 28h-26v22h34v18H58v-18h34v-22H74z" fill="#FF6B57" opacity="0.92"/>
+    <path d="M128 44l14 14 30-32" fill="none" stroke="#FFF4E6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="352" y="196" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="92" font-weight="800" fill="#FFF4E6" letter-spacing="-2">eval<tspan fill="#FF6B57">smith</tspan></text>
+  <text x="356" y="246" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" fill="#BFE9E0">Forge verified coding-eval tasks from real bug fixes.</text>
+  <text x="356" y="290" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="20" fill="#7FD1C0" opacity="0.9">fail-to-pass  ·  hidden tests  ·  rubric scoring  ·  zero dependencies</text>
+
+  <!-- fail -> pass flip -->
+  <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="24" font-weight="700">
+    <g transform="translate(938 48)">
+      <rect width="246" height="52" rx="14" fill="#2A1216" stroke="#FF6B57" stroke-width="2"/>
+      <circle cx="30" cy="26" r="9" fill="#FF6B57"/>
+      <text x="56" y="35" fill="#FFB4A8">FAIL  base</text>
+    </g>
+    <path d="M1061 108v20" stroke="#FFF4E6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1049 118l12 14 12-14" fill="none" stroke="#FFF4E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(938 140)">
+      <rect width="246" height="52" rx="14" fill="#0A2E2A" stroke="#7FD1C0" stroke-width="2"/>
+      <circle cx="30" cy="26" r="9" fill="#7FD1C0"/>
+      <text x="56" y="35" fill="#C9F5EA">PASS  +fix</text>
+    </g>
+  </g>
+</g>
+</svg>
